@@ -1,1 +1,1 @@
-select public.kilpistore_mittarit_json() as d
+select public.kilpistore_mittarit_json() as d, public.markkinointi_mittarit_json() as m
