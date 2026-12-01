@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "select public.kilpistore_mittarit_json() as d, public.markkinointi_mittarit_json() as m",
+      "body": "select public.kilpistore_mittarit_json() as d, public.markkinointi_mittarit_json() as m, public.markkinointi_ehdotukset_json() as e",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
