@@ -51,6 +51,10 @@
     {
       "id": "Tiskitilaus",
       "isDefault": false
+    },
+    {
+      "id": "Mittarit",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {
