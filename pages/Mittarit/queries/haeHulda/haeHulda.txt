@@ -1,0 +1,1 @@
+select public.markkinointi_hulda_json() as h

@@ -1,1 +1,1 @@
-select public.markkinointi_ehdotus_kasittele(({{(mittaritNakyma.model.toimi || {}).id}})::bigint, ({{(mittaritNakyma.model.toimi || {}).tila}})::text, ({{(mittaritNakyma.model.toimi || {}).kommentti || ''}})::text)
+select public.markkinointi_ehdotus_kasittele(({{(mittaritNakyma.model.toimi || {}).id}})::bigint, ({{(mittaritNakyma.model.toimi || {}).tila}})::text, ({{(mittaritNakyma.model.toimi || {}).kommentti || ''}})::text, ({{(mittaritNakyma.model.toimi || {}).kasittelija || ''}})::text)

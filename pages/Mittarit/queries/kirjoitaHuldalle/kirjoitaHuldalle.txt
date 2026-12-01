@@ -1,0 +1,1 @@
+select public.markkinointi_hulda_kirjoita(({{(mittaritNakyma.model.kirjoita || {}).ehdotus_id || 0}})::bigint, ({{(mittaritNakyma.model.kirjoita || {}).ketju || ''}})::text, ({{(mittaritNakyma.model.kirjoita || {}).kirjoittaja || appsmith.user.name || ''}})::text, ({{(mittaritNakyma.model.kirjoita || {}).teksti || ''}})::text) as id
