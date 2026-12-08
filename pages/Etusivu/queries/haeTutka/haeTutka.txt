@@ -18,7 +18,7 @@ select json_build_object(
    to_char(saapuva_ts at time zone 'Europe/Helsinki', 'YYYY-MM-DD"T"HH24:MI:SS'),
    to_char(lahteva_ts at time zone 'Europe/Helsinki', 'YYYY-MM-DD"T"HH24:MI:SS'),
    to_char(status_ts at time zone 'Europe/Helsinki', 'YYYY-MM-DD"T"HH24:MI:SS'),
-   huomio_taso, coalesce(huomio, ''),
+   null::int, '', -- AI-valvonta lopetettu 8.12.2026
    to_char(kuitattu_ilman_vastausta_at at time zone 'Europe/Helsinki', 'YYYY-MM-DD"T"HH24:MI:SS'),
    id) order by tp_numero) from t), '[]'::json)
 ) as d;
